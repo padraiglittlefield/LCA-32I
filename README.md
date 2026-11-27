@@ -3,14 +3,14 @@ Simple Out of Order processor based on RiscV-32I
 
 ## Layout
 ```
-rtl/core/        synthesizable RTL (core_pkg.sv, core.sv, all units)
-filelists/rtl.f  ordered RTL source list; the single source of truth for every flow
-tb/              unit testbenches (tb_<module>.sv)
-sim/             Verilator flow (Makefile, regress.sh)
-fpga/            FPGA synthesis/implementation (placeholder)
-asic/            ASIC synthesis and APR (placeholder)
-docs/            block diagram, ISA reference card
-build/           all generated output (gitignored)
+rtl/                source RTL
+filelists/rtl.f     ordered RTL source list
+tb/                 unit testbenches (tb_<module>.sv)
+sim/                Verilator flow (Makefile, regress.sh)
+fpga/               FPGA synthesis/implementation
+asic/               ASIC synthesis and APR
+docs/               block diagram, ISA reference card
+build/              all generated output 
 ```
 
 ## Running Testbenches
